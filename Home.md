@@ -1,1 +1,1 @@
-Welcome to the archicases wiki!
+[Общая структура репозитория](https://github.com/ru-arc/archicases/wiki/Правила-именования-файлов-с-кейсами)
